@@ -1,5 +1,9 @@
 # Co-op
 
+**Live demo:** https://pk-patel-13.github.io/co-op-easy/
+
+> **Status: demo.** Browsing, search, the map and company pages work on the live site. Sign-up, requests and reviews are built and tested, but switched off there because no database is connected yet.
+
 Co-op connects people who need construction work or materials in Miami with the contractors and suppliers who can do it.
 
 - **Clients** (homeowners and construction firms) find companies near them, see who's open right now, who replies fast and who has good reviews, and send a request.
@@ -130,7 +134,7 @@ Verified contractors see requests sent to their company or to their whole catego
 ```bash
 pip install pgserver "psycopg[binary]" playwright
 python tests/db/test_database.py     # 84 checks: every security rule and function, on real PostgreSQL
-python tests/ui/test_ui.py           # 100 checks in the browser (uses Microsoft Edge)
+python tests/ui/test_ui.py           # 101 checks in the browser (uses Microsoft Edge)
 ```
 
 - **Database tests** start a throwaway PostgreSQL, run every file in `supabase/`, then act as a signed-out visitor, clients, contractors and an admin. They check what each person can and can't see or change.
@@ -150,7 +154,7 @@ GitHub runs both on every push to `dev` or `main` (see the **Actions** tab).
 
 ## Where the data comes from
 
-- **Companies and branches:** each company's official website and branch pages, checked 2026-09-30. Branch managers are named only where the company publishes them. Every company name links to its website.
+- **Companies and branches:** each company's official website and branch pages, checked 2026-09-30. Branches list a general contact, not personal phone numbers or emails. Every company name links to its website.
 - **Branches:** SRS Building Products (3), Cemex (3 Miami plants) and Rexel (2) have more than one location. South Dade Electrical mentions three warehouses but publishes one address, so only that one is listed.
 - **Images:** logos and photos from each company's own website. The six companies without a confirmed image of their own show colored initials.
 - **Ratings and reply times:** only from requests and reviews made on Co-op. Nothing is copied from Google or Yelp.

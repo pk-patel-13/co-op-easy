@@ -55,7 +55,7 @@ create table if not exists public.branches (
   hours_text       text,
   schedule         jsonb,            -- {"1": [6.5, 16], ...}  day 0 = Sunday, Miami time
   always_open      boolean not null default false,
-  contact          text,             -- e.g. the branch manager, as published by the company
+  contact          text,             -- e.g. the branch counter; no personal phone numbers or emails
   page             text              -- the web page where this branch was checked
 );
 

@@ -827,7 +827,7 @@
   "description": "Contractors rely on SRS Building Products for superior building materials and roofing supplies, backed by world-class customer service.",
   "email": null,
   "website": "https://www.srsdistribution.com/en/markets/our-brands/srs-building-products/",
-  "contact": "Each branch has its own manager (see branches)",
+  "contact": "Each branch has its own counter (see branches)",
   "items": [
    "Asphalt shingles",
    "Tile roofing",
@@ -883,7 +883,7 @@
      ]
     },
     "always_open": false,
-    "contact": "Abe Cordoba, Branch Manager (305-433-0469, acordoba@srsbuildingproducts.com)",
+    "contact": "Branch counter",
     "page": "https://www.srsdistribution.com/en/markets/our-brands/srs-building-products/srs-building-products---miami/",
     "id": "srs-building-products-1"
    },
@@ -921,7 +921,7 @@
      ]
     },
     "always_open": false,
-    "contact": "Winder Perez, Branch Manager (561-690-2423, Winder.Perez@suncoastrooferssupply.com)",
+    "contact": "Branch counter",
     "page": "https://www.srsdistribution.com/en/markets/our-brands/srs-building-products/srs-building-products---southeast-miami/",
     "id": "srs-building-products-2"
    },
@@ -958,7 +958,7 @@
      ]
     },
     "always_open": false,
-    "contact": "Joseph Iammarino, Branch Manager (561-400-1274, Joseph.Iammarino@srsbuildingproducts.com)",
+    "contact": "Branch counter",
     "page": "https://www.srsdistribution.com/en/markets/our-brands/srs-building-products/srs-building-products---ft-lauderdale/",
     "id": "srs-building-products-3"
    }

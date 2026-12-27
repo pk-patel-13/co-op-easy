@@ -166,7 +166,7 @@ def preview_tests(browser):
     check("company: SRS lists 3 branches", page.locator(".branch-item").count() == 3)
     page.wait_for_selector("#c-map .pin")
     check("company: SRS map shows 3 pins", page.locator("#c-map .pin").count() == 3)
-    check("company: branch managers shown", "Abe Cordoba" in page.inner_text(".branch-list"))
+    check("company: branch contacts shown", "Branch counter" in page.inner_text(".branch-list"))
     check("company: name links to the real website", page.get_attribute(".profile h1 a", "href").startswith("https://www.srsdistribution.com"))
     check("company: directions link per branch", page.locator('.branch-item a[href*="google.com/maps/dir"]').count() == 3)
     img, cap = page.locator(".profile-image img").bounding_box(), page.locator(".profile-image figcaption").bounding_box()
